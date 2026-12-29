@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 174" width="240" height="174"><defs><pattern id="dot" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2" cy="2" r="1.35" fill="#111"/></pattern></defs><g stroke="#111" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.5" fill="white">
+<path d="M48 78h164v82H48z" fill="url(#dot)"/>
+<path d="M39 72h164v81H39Z"/>
+<path d="M39 72h164v21H39Z" fill="#111"/>
+<path d="M55 91l18-17m24 17 18-17m24 17 18-17m24 17 18-17" stroke="#fff" stroke-width="9"/>
+<g transform="rotate(-16 39 72)">
+  <path d="M39 51h164v21H39Z" fill="#111"/>
+  <path d="M55 54l17 15m24-15 17 15m24-15 17 15m24-15 17 15" stroke="#fff" stroke-width="9"/>
+</g>
+<path d="M204 46l15-12m-9 26 20-1M15 76h10m-6-15 8 4" fill="none"/>
+<g transform="translate(122 122) scale(1.15)" stroke="none"><g transform="translate(-19.7 0)"><circle r="20" fill="#111"/><circle r="15.6" fill="#fff"/><path fill="#111" d="M-16-6A17 17 0 0 1 16-6Z"/><circle cx="-2" cy="2" r="6.5" fill="#111"/></g><g transform="translate(19.7 0)"><circle r="20" fill="#111"/><circle r="15.6" fill="#fff"/><path fill="#111" d="M-16-6A17 17 0 0 1 16-6Z"/><path fill="#111" d="M-8-4H4V8H-8Z"/></g></g></g></svg>
