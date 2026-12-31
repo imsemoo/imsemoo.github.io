@@ -1,0 +1,140 @@
+/* The pocket version of the studio character */
+.semoo-dock {
+  --space:clamp(12px,1.8vw,32px);
+  --base:calc(var(--space) + env(safe-area-inset-bottom,0px));
+  --yellow:#f7d663;
+  --pink:#ff9eae;
+  --ink:#111;
+  position:fixed; inset-inline-end:var(--space); inset-block-end:var(--base);
+  display:flex; align-items:center; gap:7px; z-index:90;
+  font:400 16px/1.56 Readex,sans-serif; color:var(--ink);
+  text-align:start; isolation:isolate; pointer-events:none;
+}
+.semoo-dock [hidden],.semoo-dock[hidden],.semoo-dock dialog:not([open]) {display:none!important}
+.semoo-dock :is(button,textarea,a) {font:inherit; color:inherit; letter-spacing:normal}
+.semoo-dock :is(button,a,dialog,.semoo-tip) {pointer-events:auto}
+.semoo-dock button {display:grid;place-items:center;background:none;cursor:pointer;border:none; padding:0;min-block-size:44px;touch-action:manipulation;}
+.semoo-dock svg {display:block;direction:ltr;flex-shrink:0}
+.semoo-dock :is(button,a,.semoo-scroll):focus-visible {outline:3px solid #4233b0;outline-offset:3px}
+.semoo-dock .semoo-launch {
+  position:relative;inline-size:clamp(73px,6.3vw,98px);aspect-ratio:104/96; border-radius:50%;
+  transform-origin:center 85%; transition:translate .3s var(--out),scale .28s var(--out);
+}
+.semoo-launch svg {width:100%;height:auto;overflow:visible;filter:drop-shadow(0 1px 0 white) drop-shadow(0 -1px 0 white)}
+.semoo-sticker,.semoo-hat,.semoo-squint,.semoo-glint,.semoo-mini-eyes {transform-box:fill-box;transform-origin:center}
+.semoo-hat {transform-origin:20% 90%;transition:transform .45s var(--out)}
+.semoo-gaze {transform:translate(var(--dx,1px),var(--dy,-1px));transition:transform .15s ease-out}
+.semoo-dock .semoo-launch:is(:hover,:focus-visible) {translate:0 -5px;scale:1.07}
+.semoo-launch:is(:hover,:focus-visible) .semoo-hat {transform:translateY(-3px) rotate(-12deg)}
+.semoo-dock .semoo-launch:active {scale:.94}
+.semoo-tip {
+  display:flex; align-items:center; background:#fff;border:2px solid #111;box-shadow:3px 3px #111;
+  transform-origin:center;position:relative;align-self:center; margin-block-start:10px;
+}
+.semoo-tip::after {content:"";position:absolute;inset-inline-end:-7px;inline-size:10px;block-size:10px;
+  rotate:45deg;background:white;border-block-start:2px solid;border-inline-end:2px solid;pointer-events:none}
+[dir="rtl"] .semoo-tip::after {rotate:-45deg}
+.semoo-dock .semoo-prompt {font-size:15px;font-weight:650;padding-inline:14px 6px}
+.semoo-dock .semoo-dismiss {font-size:21px; inline-size:39px; color:#565656;}
+.semoo-dock .semoo-prompt:hover {text-decoration:underline;text-underline-offset:4px}
+.semoo-dock:has(dialog[open]) > :is(.semoo-launch,.semoo-tip) {visibility:hidden;pointer-events:none}
+.semoo-dock .semoo-panel {
+  position:fixed;inset:auto; inset-inline-end:var(--space);inset-block-end:var(--base);
+  width:min(412px,100vw - 2 * var(--space));height:auto;
+  max-width:none;max-height:min(660px,100dvh - var(--base) - 18px);
+  display:flex;flex-direction:column; background:#fff; color:#111; border:3px solid;
+  box-shadow:5px 6px #111; margin:0; padding:0;
+  font:400 16px/1.55 Readex,sans-serif;overflow:hidden; text-align:start;
+}
+.semoo-bar {display:flex;align-items:center; gap:8px; background:var(--yellow);border-block-end:2px solid;padding:7px 12px;flex:none;}
+.semoo-bar h2 {font:850 21px/1.15 Anybody,Changa,sans-serif;letter-spacing:-.03em;flex:1;text-transform:none;color:#111;margin:0}
+:lang(ar) .semoo-bar h2 {font:800 21px/1.45 Changa,sans-serif;letter-spacing:normal}
+.semoo-bar button {width:40px}
+.semoo-bar button:hover,.semoo-dismiss:hover {background:#fff}
+.semoo-scroll {min-block-size:0; overflow:auto; overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#aaa transparent;}
+.semoo-hello {padding:20px}
+.semoo-hello h3 {font:860 28px/1.15 Anybody,Changa,sans-serif;letter-spacing:-.035em;margin:0 0 6px}
+:lang(ar) .semoo-hello h3 {font:800 26px/1.45 Changa,sans-serif;letter-spacing:normal}
+.semoo-hello p {font:400 15px/1.6 Readex,sans-serif; margin:0 0 17px}
+.semoo-prompts {display:grid;gap:8px}
+.semoo-prompts button {display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;text-align:start;
+  font-weight:550;line-height:1.5;border:1.8px solid; padding:9px 12px;transition:background .16s}
+.semoo-prompts button::after {content:'↗';font:20px Arial,sans-serif;transform:scaleX(var(--way))}
+.semoo-prompts button:is(:hover,:focus-visible) {background:#ffe998}
+.semoo-prompts button:first-child {background:#ffd0d6}
+.semoo-prompts button:first-child:hover {background:var(--pink)}
+.semoo-log:not(:empty) {padding:18px}
+.semoo-log .semoo-user {
+  font:500 15px/1.55 Readex,sans-serif;margin-inline-start:auto;background:#ffdfeb;padding:9px 12px;
+  width:fit-content;max-width:93%;border-inline-end:3px solid; margin-block:16px 12px;
+}
+.semoo-log .semoo-user:first-child {margin-block-start:0}
+.semoo-log :is(p,strong,a) {font:inherit;letter-spacing:normal;text-transform:none;overflow-wrap:anywhere;white-space:pre-line;margin:0}
+.semoo-log p {font-size:15px;line-height:1.62;margin-block:6px}
+.semoo-log strong {font-size:18px;font-weight:700}
+.semoo-log a {display:flex;align-items:center;gap:10px;font-size:14px; font-weight:600;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+.semoo-log a img {width:56px;height:38px;object-fit:cover;object-position:top;border:1px solid}
+.semoo-log a:hover {text-decoration-thickness:2px}
+.semoo-log .semoo-work {margin-block-start:10px;border-top:1px solid #ddd;padding-block:6px}
+.semoo-status:not(:empty) {margin:0 16px 10px;font:500 14px/1.5 Readex,sans-serif}
+.semoo-dock .semoo-compose {margin:0 16px; display:flex; gap:6px; align-items:flex-end; border:2px solid; padding:6px; flex:none;background:white}
+.semoo-compose:focus-within {box-shadow:3px 3px #111}
+.semoo-dock .semoo-compose textarea {display:block;width:100%;min-width:0;min-height:48px;height:48px;margin:0;padding:3px 6px;border:0;background:#fff;resize:none;outline:0;font:400 16px/1.35 Readex,sans-serif}
+.semoo-compose textarea:placeholder-shown {direction:inherit}
+.semoo-dock .semoo-compose button {flex:none;width:44px; min-height:44px; background:#111;color:white}
+.semoo-compose button svg {transform:scaleX(var(--way))}
+.semoo-dock .semoo-compose button:hover {background:var(--yellow);color:#111}
+.semoo-dock .semoo-privacy {font:450 12.5px/1.5 Readex,sans-serif;color:#404040;padding:9px 16px 12px;margin:0;flex:none}
+.semoo-dock [disabled] {opacity:.65; cursor:wait}
+@media(max-width:760px){
+  .semoo-dock {--space:12px}
+  .semoo-dock .semoo-launch {inline-size:64px}
+  .semoo-dock .semoo-panel {max-height:min(605px,100dvh - var(--base) - 16px);box-shadow:3px 4px #111}
+  .semoo-hello {padding:16px}
+  .semoo-dock .semoo-prompt {font-size:14px}
+  .semoo-bar {padding:5px 8px;gap:4px}
+  .semoo-bar button {width:38px}
+  .semoo-dock .semoo-bar h2 {font-size:18px}
+  .semoo-dock:has(.semoo-tip:not([hidden])) {gap:3px}
+}
+@media(max-height:465px){
+  .semoo-bar {padding-block:0}
+  .semoo-dock .semoo-privacy {padding-block:4px}
+  .semoo-dock .semoo-launch {width:56px}
+}
+@media(prefers-reduced-motion:no-preference) {
+  .semoo-launch {animation:semoo-in .55s var(--out) both}
+  .semoo-sticker {animation:semoo-drift 4.8s ease-in-out infinite}
+  .semoo-squint {animation:semoo-blink 6.6s infinite}
+  .semoo-glint {animation:semoo-sparkle 4.8s ease-in-out infinite}
+  .semoo-tip,.semoo-panel[open],.semoo-log>div:last-child {animation:semoo-in .35s var(--out) both}
+  .semoo-dock[data-thinking] .semoo-mini-eyes {animation:semoo-read .65s ease-in-out infinite alternate}
+}
+@keyframes semoo-in {from {opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes semoo-drift {50% {transform:translateY(-3px) rotate(3deg)}}
+@keyframes semoo-blink {0%,37%,41%,47%,100% {scale:1}39%,46% {scale:1 .07}44% {scale:1}}
+@keyframes semoo-sparkle {0%,58%,100% {scale:.76}72% {scale:1.1;rotate:60deg}}
+@keyframes semoo-read {from {translate:-3px}to {translate:2px}}
+@media(prefers-reduced-motion:reduce){.semoo-dock * {transition:none!important;animation:none!important}}
+.studio .ai-notice {font:450 14px/1.55 Readex,sans-serif;margin-block-start:17px;}
+.semoo-dock .semoo-launch {touch-action:none;user-select:none}
+.semoo-dock[data-flip],.semoo-dock[data-flip] .semoo-panel {inset-inline-start:var(--space);inset-inline-end:auto}
+.semoo-log .semoo-work {direction:inherit;text-decoration:none}
+.semoo-work span {min-inline-size:0;overflow-wrap:anywhere}
+.semoo-work small {display:block;font-size:12px;font-weight:400;line-height:1.45;color:#555}
+:lang(ar) .semoo-work small {text-align:right}
+.semoo-work:is(:hover,:focus-visible) span {text-decoration:underline;text-underline-offset:3px}
+@media(min-width:801px) {
+  .studio .foot {padding-inline-end:clamp(58px,5vw,86px)}
+  .studio:has(.welcome:not([hidden])) .semoo-panel {
+    inset-inline:auto calc(5.5% + (42.7% - min(418px,41%)) / 2);
+    width:min(418px,41vw);inset-block:auto 50%;translate:0 50%;
+  }
+  .studio:has(.semoo-panel[open]) .drawing {visibility:hidden}
+}
+@media(max-width:800px) {
+  .studio .foot {padding-inline-end:65px}
+  .studio .foot .privacy {font-size:12px}
+  .studio .foot .portfolio-stack img {max-width:36px}
+}
+@media print {.semoo-dock {display:none!important}}

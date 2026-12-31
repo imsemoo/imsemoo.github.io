@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <defs>
+    <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(23)"><circle cx="2" cy="2" r="1.25"/></pattern>
+  </defs>
+  <ellipse cx="125" cy="145" rx="85" ry="8" fill="url(#grain)"/>
+  <g stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-7 106 78)">
+      <rect x="40" y="33" width="138" height="102" fill="#111"/>
+      <rect x="35" y="27" width="138" height="102" fill="white"/>
+      <path fill="#f7d663" d="M35 27h138v28H35z"/>
+      <path fill="none" stroke-width="8" d="M61 15v22m43-22v22m43-22v22"/>
+      <circle cx="80" cy="90" r="22" fill="white"/>
+      <circle cx="124" cy="90" r="22" fill="white"/>
+      <circle cx="87" cy="93" r="10" fill="#111"/>
+      <path d="M122 84h18v18h-18z" fill="#111"/>
+    </g>
+    <circle cx="171" cy="104" r="37" fill="#f79ab3"/>
+    <path d="M171 81v23l17 7" fill="none" stroke-width="7"/>
+    <path d="m197 45 12-11m-6 24 20-3M22 87l-12 1m12 11-8 6" fill="none"/>
+  </g>
+</svg>

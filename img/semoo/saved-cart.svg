@@ -1,0 +1,20 @@
+<svg width="240" height="160" viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="tones" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><circle cx="2" cy="2" r="1" fill="#111"/></pattern>
+  </defs>
+  <ellipse cx="120" cy="145" rx="87" ry="7" fill="url(#tones)"/>
+  <g stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="none" d="M21 44h25l22 82h91M155 126q17 0 17-15"/>
+    <path d="m77 74-6-37 75-10 9 56" fill="#f7d663"/>
+    <path d="M87 41q-3-43 39-7" fill="none"/>
+    <path fill="#fff" d="M53 60h138l-18 50H69Z"/>
+    <path d="M88 101 81 70m64 31 7-31m15 28 8-28m-68 30-3-30m21 30 2-30" stroke-width="4"/>
+    <circle cx="86" cy="132" r="12" fill="#fff"/><circle cx="151" cy="132" r="12" fill="#fff"/>
+    <g transform="rotate(9 171 42)">
+      <path fill="#ff91a2" d="M130 16h70v51h-70z"/>
+      <circle cx="151" cy="41" r="14" fill="#fff"/><circle cx="179" cy="41" r="14" fill="#fff"/>
+      <circle cx="149" cy="44" r="5" fill="#111" stroke="none"/><path d="M172 39h10v10h-10z" fill="#111" stroke="none"/>
+    </g>
+    <path d="m45 82-27 2m23 12-13 6m187-48 14-4m-12 16 8 2" fill="none"/>
+  </g>
+</svg>

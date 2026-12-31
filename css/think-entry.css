@@ -1,0 +1,11 @@
+.think-eyes { display: block; cursor: pointer; }
+.think-invite { display: inline-flex; align-items: center; gap: 10px; background: #f7d663; border: 2px solid var(--ink); box-shadow: 3px 3px var(--ink); font-size: 16px; font-weight: 650; margin-block-start: 15px; min-height: 44px; padding: 5px 14px; transition: translate .2s var(--out), box-shadow .2s; }
+.think-invite .arrow-icon { width: 21px; transform: rotate(-35deg); }
+[dir=rtl] .think-invite .arrow-icon { transform: scaleX(-1) rotate(-35deg); }
+.think-invite:hover { translate: -1px -2px; box-shadow: 5px 5px var(--ink); }
+.think-invite:active { translate: 2px 2px; box-shadow: 1px 1px var(--ink); }
+.think-invite:hover svg:first-child { rotate: -8deg; }
+@media (max-width:800px) {
+  .think-invite { margin-block-start: 12px; font-size: 15px; padding: 4px 10px; }
+}
+@media (prefers-reduced-motion:reduce) { .think-invite { transition: none; } }

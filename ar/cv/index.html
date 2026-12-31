@@ -20,6 +20,12 @@
 <link rel="icon" type="image/svg+xml" href="../../img/semoo/semoo.svg">
 <link rel="stylesheet" href="../../css/site.css?v=35">
 <link rel="stylesheet" href="../../css/cv.css?v=2">
+<link rel="stylesheet" href="../../css/companion.css?v=3">
+<script defer src="../../js/folio-data.js?v=1"></script>
+<script defer src="../../js/work-facts.js?v=1"></script>
+<script defer src="../../js/ideas-ar.js?v=2"></script>
+<script defer src="../../js/search-folio.js?v=2"></script>
+<script defer src="../../js/companion.js?v=4"></script>
 </head>
 <body>
 <nav class="cv-tools" aria-label="روابط السيرة الذاتية">
@@ -140,5 +146,70 @@
   </p>
 </section>
 </main>
+
+
+
+<aside class="semoo-dock" data-page="cv" data-root="../../" data-locale="../" hidden>
+  <div class="semoo-tip" hidden>
+    <button type="button" class="semoo-prompt">اسأل سيمو</button>
+    <button type="button" class="semoo-dismiss" aria-label="إخفاء التلميح">×</button>
+  </div>
+  <button type="button" class="semoo-launch" aria-haspopup="dialog" aria-controls="semoo-panel" aria-expanded="false" aria-label="فكر مع سيمو">
+    <svg viewBox="0 0 104 96" width="96" height="89" direction="ltr" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="semoo-sticker">
+        <circle cx="52" cy="53" r="39" fill="#111" transform="translate(1 2)"/>
+        <circle cx="52" cy="53" r="39" fill="#f7d663" stroke="#111" stroke-width="2"/>
+        <g transform="rotate(-8 52 52)">
+          <path d="M10 55a22 22 0 0 1 42-9 22 22 0 1 1 0 18 22 22 0 0 1-42-9Z" fill="#111" stroke="#fff" stroke-width="3"/>
+          <circle cx="32" cy="55" r="22" fill="#111"/><circle cx="72" cy="55" r="22" fill="#111"/>
+          <g class="semoo-squint">
+            <circle cx="32" cy="55" r="15" fill="white"/><circle cx="72" cy="55" r="15" fill="white"/>
+            <g class="semoo-gaze" fill="#111">
+              <circle cx="32" cy="55" r="8.2"/><path d="M65 48h14v14H65z"/>
+              <path d="m28 53 2-2m38 2 2-2" stroke="white" stroke-width="2.3" stroke-linecap="round"/>
+            </g>
+          </g>
+          <g class="semoo-hat" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M12 42Q8 14 30 8Q52 3 62 24L74 22Q89 21 82 27L21 47Q11 52 12 42Z" fill="#ff8fa1" stroke="#fff" stroke-width="6"/>
+            <path d="M12 42Q8 14 30 8Q52 3 62 24Q31 29 12 42Z" fill="#ff8fa1"/>
+            <path d="M14 40Q35 24 74 22Q89 21 82 27L18 47Q9 51 14 40Z" fill="#ff8fa1"/>
+            <path d="M20 36Q13 18 31 8Q21 15 27 33" stroke-width="1.5"/>
+            <path d="m37 14 5 12m-9-3 13-6m-13 1 13 5m-9 3 5-12" stroke-width="2.9"/>
+            <path d="m27 8 5-1" stroke-width="4"/>
+          </g>
+        </g>
+        <path class="semoo-glint" d="M90 9Q91 20 101 21Q91 22 90 33Q88 22 79 21Q88 20 90 9Z" fill="#111" stroke="#fff" stroke-width="1.4"/>
+      </g>
+    </svg>
+  </button>
+  <dialog class="semoo-panel" id="semoo-panel" aria-labelledby="semoo-heading">
+    <div class="semoo-bar">
+      <svg viewBox="0 0 48 26" width="42" height="24" direction="ltr" aria-hidden="true" fill="currentColor"><circle cx="12" cy="13" r="12"/><circle cx="36" cy="13" r="12"/><g fill="white"><circle cx="12" cy="13" r="8"/><circle cx="36" cy="13" r="8"/></g><g class="semoo-mini-eyes"><circle cx="13" cy="13" r="4"/><path d="M33 9h8v8h-8z"/></g></svg>
+      <h2 id="semoo-heading">فكر مع سيمو</h2>
+      <button type="button" class="semoo-new" hidden aria-label="محادثة جديدة" title="محادثة جديدة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></button>
+      <button type="button" class="semoo-close" aria-label="إغلاق"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="semoo-scroll" tabindex="0">
+      <div class="semoo-hello">
+        <h3>إيه اللي في بالك؟</h3>
+        <p>احكيلي عن مشروعك أو اسألني عن شغل إسلام</p>
+        <div class="semoo-prompts">
+          <button type="button">وريني مشروع قريب من فكرتي</button>
+          <button type="button">إزاي أقلل الطلبات اللي مش بتكمل؟</button>
+          <button type="button">إيه خبرة إسلام في البرمجة؟</button>
+        </div>
+      </div>
+      <div class="semoo-log" role="log" aria-live="polite" aria-relevant="additions"></div>
+    </div>
+    <p class="semoo-status" role="status"></p>
+    <form class="semoo-compose">
+      <textarea aria-label="سؤالك لسيمو" rows="2" dir="auto" maxlength="700" required placeholder="اكتب سؤالك هنا"></textarea>
+      <button type="submit" aria-label="إرسال"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+      <button type="button" class="semoo-stop" hidden aria-label="إيقاف"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 1h14v14H1z"/></svg></button>
+    </form>
+    <p class="semoo-privacy">بحث محلي في البورتفوليو</p>
+  </dialog>
+</aside>
+
 </body>
 </html>
