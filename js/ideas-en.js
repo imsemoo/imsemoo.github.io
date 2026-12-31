@@ -114,28 +114,28 @@ const topics = {
         ]
       },
       {
-        "slug": "nafas",
-        "name": "Food orders",
-        "title": "Start with what’s available",
-        "description": "Filter meals by the customer’s area and preferred time before they add anything to the cart.",
+        "slug": "habbaya",
+        "name": "Camera search",
+        "title": "Start with a photo",
+        "description": "In Habbaya, people can scan a package or search by name, then show the result to a pharmacist in large type.",
         "steps": [
           {
-            "title": "Where should lunch go?",
-            "detail": "Try ordering lunch in Maadi.",
-            "action": "Find meals",
+            "title": "Find a package",
+            "detail": "Use the camera or enter the name.",
+            "action": "Scan package",
             "icon": "idea-mobile"
           },
           {
-            "title": "Available at 2 pm",
-            "detail": "Chicken and potatoes for two.",
-            "action": "Choose meal",
+            "title": "Check the match",
+            "detail": "Compare the name and photo with the package.",
+            "action": "Open details",
             "icon": "sketch"
           },
           {
-            "title": "Track the order",
-            "detail": "The meal is being prepared. Pickup time stays visible.",
+            "title": "Show the pharmacist",
+            "detail": "The name and package photo fill the screen.",
             "action": "Replay",
-            "icon": "delivery"
+            "icon": "idea-mobile"
           }
         ]
       },

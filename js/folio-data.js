@@ -1,15 +1,5 @@
 // Public portfolio index for offline matching.
 const portfolio = {
-  "muasher": {
-    "name": "Muasher",
-    "arabic": "مؤشر",
-    "img": "img/work/muasher-preview.webp",
-    "type": "design front full",
-    "en": "Designed and built a dashboard for comparing page growth and post performance across accounts.",
-    "ltr": "../work/index.html#muasher",
-    "ar": "صممت وبرمجت لوحة لمقارنة نمو الصفحات وأداء المنشورات عبر الحسابات",
-    "rtl": "../work/index.html#muasher"
-  },
   "tarjuman": {
     "name": "Tarjuman",
     "arabic": "ترجمان",
@@ -49,16 +39,6 @@ const portfolio = {
     "ltr": "../index.html#case-connect",
     "ar": "صممت الهوية والموقع ولوحة جدولة المنشورات بالعربي والإنجليزي",
     "rtl": "../index.html#case-connect"
-  },
-  "naqsh": {
-    "name": "Naqsh",
-    "arabic": "نقش",
-    "img": "img/work/naqsh-preview.webp",
-    "type": "design front full",
-    "en": "Designed and developed an editorial workspace that helps newsrooms draft articles from source material.",
-    "ltr": "../work/index.html#naqsh",
-    "ar": "صممت وبرمجت مساحة عمل تساعد المحررين على تحويل المواد الأولية إلى مسودات صحفية",
-    "rtl": "../work/index.html#naqsh"
   },
   "devlo": {
     "name": "Devlo CMS",
@@ -220,16 +200,6 @@ const portfolio = {
     "ar": "صممت الهوية وبرمجت شريط الأخبار العاجلة وخريطة توضح مكان كل خبر ووقت ظهوره",
     "rtl": "../work/index.html#barq"
   },
-  "intimedev": {
-    "name": "IntimeDev",
-    "arabic": "IntimeDev",
-    "img": "img/work/intimedev-600.webp",
-    "type": "front",
-    "en": "Built the agency’s front end with scroll-based animation.",
-    "ltr": "../work/index.html#intimedev",
-    "ar": "برمجت واجهة موقع الشركة وحركات التمرير",
-    "rtl": "../work/index.html#intimedev"
-  },
   "inside": {
     "name": "The Inside – Palestine",
     "arabic": "ذا إنسايد فلسطين",
@@ -350,36 +320,6 @@ const portfolio = {
     "ar": "صممت تجربة بحث عن الدواء بالعربي والإنجليزي تشمل تصوير العلبة وعرض التفاصيل للصيدلي بخط كبير",
     "rtl": "../work/index.html#habbaya"
   },
-  "satrein": {
-    "name": "Satrein",
-    "arabic": "سطرين",
-    "img": "img/work/satrein-preview.webp",
-    "type": "brand design mobile",
-    "en": "Designed an Arabic card editor for adding a name, adjusting the lettering and exporting a greeting.",
-    "ltr": "../work/index.html#satrein",
-    "ar": "صممت محرر بطاقات تهنئة بالعربي يتيح كتابة الاسم وتنسيق الخط وتصدير البطاقة",
-    "rtl": "../work/index.html#satrein"
-  },
-  "raghy": {
-    "name": "Raghy",
-    "arabic": "رغي",
-    "img": "img/work/raghy-preview.webp",
-    "type": "brand design mobile",
-    "en": "Designed a year-in-review experience that turns group chat activity into stories and shareable cards.",
-    "ltr": "../work/index.html#raghy",
-    "ar": "صممت تجربة تلخص سنة من محادثات المجموعة في قصص وبطاقات قابلة للمشاركة",
-    "rtl": "../work/index.html#raghy"
-  },
-  "khayamiya": {
-    "name": "Khayamiya",
-    "arabic": "خيامية",
-    "img": "img/work/khayamiya-preview.webp",
-    "type": "brand design mobile",
-    "en": "Designed a daily Ramadan word game in which each solved puzzle adds a patch to a quilt.",
-    "ltr": "../work/index.html#khayamiya",
-    "ar": "صممت لعبة كلمات رمضانية يضيف فيها كل لغز محلول قطعة جديدة إلى لوحة الخيامية",
-    "rtl": "../work/index.html#khayamiya"
-  },
   "inpal": {
     "name": "In Palestine Today",
     "arabic": "فلسطين اليوم",
@@ -389,36 +329,6 @@ const portfolio = {
     "ltr": "../work/index.html#inpal",
     "ar": "صممت الهوية وبرمجت نسخة يومية تعرض أحداث اليوم على خط زمني تفاعلي",
     "rtl": "../work/index.html#inpal"
-  },
-  "tibaq": {
-    "name": "Tibaq",
-    "arabic": "طباق",
-    "img": "img/work/tibaq-preview.webp",
-    "type": "brand design mobile",
-    "en": "Designed a reconciliation tool that shows store owners why sales totals differ from bank deposits.",
-    "ltr": "../work/index.html#tibaq",
-    "ar": "صممت لوحة لمطابقة مبيعات متاجر سلة مع التحويلات البنكية وتفسير الفروق والرسوم",
-    "rtl": "../work/index.html#tibaq"
-  },
-  "sahra": {
-    "name": "Sahra",
-    "arabic": "سهرة",
-    "img": "img/work/sahra-preview.webp",
-    "type": "brand design mobile",
-    "en": "Designed the identity and group game flow, from joining a room to voting and revealing the intruder.",
-    "ltr": "../work/index.html#sahra",
-    "ar": "صممت هوية اللعبة وتجربة اللعب الجماعي من دخول الغرفة للتصويت وكشف الدخيل",
-    "rtl": "../work/index.html#sahra"
-  },
-  "nafas": {
-    "name": "Nafas",
-    "arabic": "نفس",
-    "img": "img/work/nafas-preview.webp",
-    "type": "brand design mobile",
-    "en": "Designed the customer and cook experiences for a home-cooked food app, from choosing a meal to tracking an order.",
-    "ltr": "../work/index.html#nafas",
-    "ar": "صممت تجربة الطلب وإدارة المطبخ في تطبيق للأكل البيتي من اختيار الوجبة لمتابعة التوصيل",
-    "rtl": "../work/index.html#nafas"
   },
   "dar": {
     "name": "DAR",
@@ -550,16 +460,6 @@ const portfolio = {
     "ar": "صممت وبرمجت مكتبة أبحاث وأرشيفا إعلاميا بالعربي والإنجليزي",
     "rtl": "../work/index.html#qasioun"
   },
-  "seyhun": {
-    "name": "Seyhun",
-    "arabic": "سيهون",
-    "img": "img/work/seyhun-preview.webp",
-    "type": "design front full",
-    "en": "Designed and built donation and sponsorship flows, from choosing a campaign and paying to reviewing transactions.",
-    "ltr": "../work/index.html#seyhun",
-    "ar": "صممت وبرمجت مسارات التبرع والكفالة من اختيار الحملة والدفع لحد مراجعة المدفوعات",
-    "rtl": "../work/index.html#seyhun"
-  },
   "bnfsj": {
     "name": "Banafsaj",
     "arabic": "بنفسج",
@@ -580,16 +480,6 @@ const portfolio = {
     "ar": "صممت وبرمجت موقع الشبكة الإخباري على نظام ديفلو",
     "rtl": "../work/index.html#qudsn"
   },
-  "isnad": {
-    "name": "Isnad",
-    "arabic": "إسناد",
-    "img": "img/work/isnad-preview.webp",
-    "type": "design front full",
-    "en": "Designed and built a workflow that turns raw video into shorter clips ready to publish.",
-    "ltr": "../work/index.html#isnad",
-    "ar": "صممت وبرمجت منصة لتحويل الفيديو الخام إلى مقاطع قصيرة جاهزة للنشر",
-    "rtl": "../work/index.html#isnad"
-  },
   "sunbird": {
     "name": "Palestine SunBird",
     "arabic": "صن بيرد فلسطين",
@@ -599,36 +489,6 @@ const portfolio = {
     "ltr": "../work/index.html#sunbird",
     "ar": "صممت وبرمجت موقعا بالإنجليزية للأخبار اليومية والتغطيات الإقليمية والتحليلات",
     "rtl": "../work/index.html#sunbird"
-  },
-  "naba": {
-    "name": "Naba 24",
-    "arabic": "نبأ فلسطين 24",
-    "img": "img/work/naba-preview.webp",
-    "type": "design front full",
-    "en": "Designed and developed a rolling news site with a real-time feed and sections for local coverage.",
-    "ltr": "../work/index.html#naba",
-    "ar": "صممت وبرمجت موقعا إخباريا يجمع آخر المستجدات على مدار الساعة والتغطيات المحلية",
-    "rtl": "../work/index.html#naba"
-  },
-  "shahed": {
-    "name": "Al Shahed",
-    "arabic": "الشاهد",
-    "img": "img/work/shahed-preview.webp",
-    "type": "design front full",
-    "en": "Designed and built a news publication with topical sections, featured reports and an archive.",
-    "ltr": "../work/index.html#shahed",
-    "ar": "صممت وبرمجت موقعا إخباريا يضم ملفات متخصصة وتقارير مختارة وأرشيفا للمواد المنشورة",
-    "rtl": "../work/index.html#shahed"
-  },
-  "hurrya": {
-    "name": "Hurrya News",
-    "arabic": "حرية نيوز",
-    "img": "img/work/hurrya-preview.webp",
-    "type": "design front full",
-    "en": "Designed and built an Arabic news site with an ongoing coverage timeline and featured stories.",
-    "ltr": "../work/index.html#hurrya",
-    "ar": "صممت وبرمجت موقعا عربيا يعرض التسلسل الزمني للتغطيات المستمرة وأهم القصص",
-    "rtl": "../work/index.html#hurrya"
   },
   "metalyol": {
     "name": "Metalyol",
@@ -670,20 +530,10 @@ const portfolio = {
     "ar": "صممت وبرمجت منصة للتحقق من الأخبار في اليمن",
     "rtl": "../work/index.html#musnad"
   },
-  "yassiru": {
-    "name": "Yassiru",
-    "arabic": "يسّروا",
-    "img": "img/semoo/test-suite.svg",
-    "type": "front full",
-    "en": "Developed the open-source platform for matching, courses and digital contracts.",
-    "ltr": "../work/index.html#yassiru",
-    "ar": "برمجت الواجهات والخلفية لمنصة مفتوحة المصدر للتوفيق والدورات والعقود الرقمية",
-    "rtl": "../work/index.html#yassiru"
-  },
   "yottasrc": {
     "name": "Yottasrc",
     "arabic": "Yottasrc",
-    "img": "img/semoo/idea-website.svg",
+    "img": "img/work/yottasrc-preview.webp",
     "type": "front",
     "en": "Built a bilingual hosting website and client dashboard.",
     "ltr": "../work/index.html#yottasrc",

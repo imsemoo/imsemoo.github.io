@@ -20,7 +20,7 @@ const semooChat = (() => {
   const clear = el('.semoo-new');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const prompts = [...dock.querySelectorAll('.semoo-prompts button')];
-  const storage = enabled ? 'semoo:chat:1' : 'semoo:search:1';
+  const storage = enabled ? 'semoo:chat:2' : 'semoo:search:2';
   const life = 15*60*1000;
   let thread, history = [], pending, timer, lastFocus;
   let selected;
