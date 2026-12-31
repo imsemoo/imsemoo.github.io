@@ -461,3 +461,24 @@ html:has(.work-detail[open]) { overflow: hidden; }
     to { transform: scale(1) rotate(0); }
   }
 }
+
+/* CV links follow the portfolio's existing text links and download icons. */
+.resume-link bdi { display: none; }
+.resume-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-block-start: 20px; }
+.resume-links a { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
+.resume-links a:hover { text-decoration-thickness: 3px; }
+@media (min-width: 801px) and (max-width: 1180px) {
+  .top { gap: 16px; }
+  .top nav { gap: 14px; font-size: 14px; }
+}
+@media (max-width: 1090px) {
+  [dir=rtl] .resume-link span { display: none; }
+  .resume-link bdi { display: inline; }
+}
+@media (min-width: 801px) and (max-width: 950px) {
+  .top, .top nav { gap: 10px; }
+  .top .name span:first-child::before { display: none; }
+}
+
+.work-directory { display: inline-flex; align-items: center; gap: .6em; min-block-size: 44px; margin-block-start: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: .3em; }
+.work-directory:hover { text-decoration-thickness: 3px; }
